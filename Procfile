@@ -1,2 +1,2 @@
-web: gunicorn django_project.wsgi
+web: cd code/chl-setup && gunicorn django_project.wsgi:application
 
